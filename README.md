@@ -27,10 +27,10 @@ I'm **Thembelihle (Lihle) Molope**, an ICT graduate from Durban University of Te
 
 My experience brings together **data analysis, business intelligence and application development**. I enjoy exploring datasets, finding patterns, building dashboards and developing database-driven applications. I'm continuously growing my skills through hands-on projects and the CAPACITI programme.
 
-- 📊 Interested in **Data Analytics and Business Intelligence**
-- 💻 Experienced with **C#, ASP.NET Core MVC, SQL and web technologies**
-- 🤖 Exploring **AI, machine learning and natural language processing**
-- 🌱 Always learning, building and improving
+- Interested in **Data Analytics and Business Intelligence**
+- Experienced with **C#, ASP.NET Core MVC, SQL and web technologies**
+- Exploring **AI, machine learning and natural language processing**
+- Always learning, building and improving
 
 <p align="center">
   <a href="https://thembelihleportfolio.netlify.app/">🌸 <strong>Explore my portfolio</strong> — a fuller look at my background, skills and projects.</a>
